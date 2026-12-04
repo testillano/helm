@@ -17,14 +17,14 @@ entries:
   ct-h2agent:
   - apiVersion: v2
     appVersion: "1.0"
-    created: "2026-11-27T19:13:28.509761195Z"
+    created: "2026-12-04T23:04:44.226150767Z"
     dependencies:
     - alias: h2agent
       name: h2agent
       repository: file://../h2agent
       version: 1.0.0
     description: Component test chart for h2agent
-    digest: bf039ca65b5da1d4c8464ac35a8f370e63985d927116c21d1645d30af487cc82
+    digest: 4df6b858c0a6cab00feee07145de1aa1764228d4f3384b68d3e8c08ed3b161a5
     name: ct-h2agent
     urls:
     - https://testillano.github.io/helm/ct-h2agent-1.0.0.tgz
@@ -62,9 +62,9 @@ entries:
   h2agent:
   - apiVersion: v2
     appVersion: "1.0"
-    created: "2026-11-27T19:13:28.51053245Z"
+    created: "2026-12-04T23:04:44.226963236Z"
     description: h2agent helm chart for Kubernetes
-    digest: 55b6db3b6d95ca67a247185ccfb6eff38ec4ca15f112cea0bd6a65d9ab10ad46
+    digest: 0e6d824b72e4ade121c49948aa2a7c00ed7d9609be069196f775cf8f84a79464
     name: h2agent
     type: application
     urls:
@@ -81,4 +81,4 @@ entries:
     urls:
     - https://testillano.github.io/helm/h2diagent-1.0.0.tgz
     version: 1.0.0
-generated: "2026-12-04T22:44:25.142192548Z"
+generated: "2026-12-04T23:04:44.225057607Z"
