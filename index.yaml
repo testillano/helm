@@ -32,7 +32,7 @@ entries:
   ct-h2diagent:
   - apiVersion: v2
     appVersion: "1.0"
-    created: "2026-12-15T17:31:08.242352969Z"
+    created: "2026-12-15T17:44:42.37586407Z"
     dependencies:
     - alias: server
       name: h2diagent
@@ -43,7 +43,7 @@ entries:
       repository: file://../h2diagent
       version: 1.0.0
     description: Component test chart for h2diagent (server + client Diameter peers)
-    digest: 89e65aa2a29f16b5312667a947c81559c66c4bfd9a0ba174f2238e2d69862629
+    digest: 588417a6f45aaac7889d2e1cbf52a7c78b5ee849819a9f99c5c24cc6d8f2acaa
     name: ct-h2diagent
     urls:
     - https://testillano.github.io/helm/ct-h2diagent-1.0.0.tgz
@@ -73,12 +73,12 @@ entries:
   h2diagent:
   - apiVersion: v2
     appVersion: "1.0"
-    created: "2026-12-15T17:31:08.243893301Z"
+    created: "2026-12-15T17:44:42.378316401Z"
     description: h2diagent (Diameter <-> HTTP/2 gateway); pure translator by default,
       optional h2agent mock-brain sidecar
-    digest: 4f9923dbcf6678b1fa8fdd337280639b168d74282185ce7154c15a9bb26eea76
+    digest: c8390576b59d66f6bf45e64fee383b7514f6c6c5df212a74a78c1969b0f5777e
     name: h2diagent
     urls:
     - https://testillano.github.io/helm/h2diagent-1.0.0.tgz
     version: 1.0.0
-generated: "2026-12-15T17:31:08.240432013Z"
+generated: "2026-12-15T17:44:42.373558221Z"
